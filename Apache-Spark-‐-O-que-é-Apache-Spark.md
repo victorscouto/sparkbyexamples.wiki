@@ -41,6 +41,19 @@ O Apache Spark nativo possui bibliotecas para **_Machine Learning_** e **_Graphs
 Fornece conectores para armazenar dados em banco de dados **NoSQL** como **MongoDB**.
 
 
+## Arquitetura do Apache Spark
+
+Apache Spark funciona em uma arquitetura **_master-slave_**, onde o **_master_** é chamado de **_Driver_** e os **_slaves_** são chamados de **_Workers_**.
+
+Quando uma aplicação Spark é executada, o **_Spark Driver_** cria um contexto que funciona como ponto de partida para a aplicação, e todas as operações (transformações e ações) são processadas nos **_Worker Nodes_**, e seus recursos gerenciados pelo **_Cluster Manager_**.
+
+![image](https://github.com/user-attachments/assets/bf5813b1-fb57-4ad0-86e0-1208c18ba40d)
+
+
+
+## Referências
+1. SparkByExamples - Introdução ao Apache Spark. Fonte: [Site Sparkbyexamples](https://sparkbyexamples.com/#introduction)
+
 
 
  
