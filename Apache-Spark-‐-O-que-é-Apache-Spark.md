@@ -47,12 +47,16 @@ Apache Spark funciona em uma arquitetura **_master-slave_**, onde o **_master_**
 
 Quando uma aplicação Spark é executada, o **_Spark Driver_** cria um contexto que funciona como ponto de partida para a aplicação, e todas as operações (transformações e ações) são processadas nos **_Worker Nodes_**, e seus recursos gerenciados pelo **_Cluster Manager_**.
 
-![image](https://github.com/user-attachments/assets/bf5813b1-fb57-4ad0-86e0-1208c18ba40d)
+![Imagem arquitetura Apache Spark](https://github.com/user-attachments/assets/bf5813b1-fb57-4ad0-86e0-1208c18ba40d)
 
+
+## Notas
+* Este artigo foi inicialmente traduzido, total ou parcialmente, do artigo publicado em inglês cujo o título é "Apache Spark 3.5 Tutorial With Examples", especificamente [desta versão](https://sparkbyexamples.com/).
 
 
 ## Referências
-1. SparkByExamples - Introdução ao Apache Spark. Fonte: [Site Sparkbyexamples](https://sparkbyexamples.com/#introduction)
+1. Introdução ao Apache Spark. Fonte: [Site Sparkbyexamples](https://sparkbyexamples.com/#introduction)
+2. Imagem sobre Arquitetura Apache Spark. Fonte: [Apache Spark](https://spark.apache.org/)
 
 
 
