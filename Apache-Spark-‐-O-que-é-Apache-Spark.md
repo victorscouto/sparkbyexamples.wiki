@@ -49,6 +49,14 @@ Quando uma aplicação Spark é executada, o **_Spark Driver_** cria um contexto
 
 ![Imagem arquitetura Apache Spark](https://github.com/user-attachments/assets/bf5813b1-fb57-4ad0-86e0-1208c18ba40d)
 
+### Tipos de Cluster Manager
+
+Apache Spark permite a configuração dos seguintes tipos de **_Cluster Manager_**:
+* Standalone - um simples **_cluster manager_** incluso no Spark para configuração simples de um cluster. Não é indicado o uso produtivo deste tipo de **_cluster manager_**.
+* Apache Mesos - **_cluster manager_** capaz de executar aplicações Hadoop MapReduce e Spark.
+* Hadoop YARN - é o **_resource manager_** no Hadoop 2. Este é o tipo de **_cluster manager_** mais utilizado.
+* Kubernetes - é um sistema **_open-source_** para automação de implementação, escalabilidade e gerenciamento de aplicações em containers.
+
 
 # Notas
 * Este artigo foi inicialmente traduzido, total ou parcialmente, do artigo publicado em inglês cujo o título é "Apache Spark 3.5 Tutorial With Examples", especificamente [desta versão](https://sparkbyexamples.com/).
