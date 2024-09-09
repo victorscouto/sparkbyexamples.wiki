@@ -33,3 +33,9 @@ Uma ação é uma operação que dispara o processamento do dado e a computaçã
 
 Portanto, um **_Spark Job_** é criado quando um ação é chamada em um RDD ou Dataframe, que dispara a execução das operações de transformação no dado.
 
+# Notas
+* Este artigo foi inicialmente traduzido, total ou parcialmente, do artigo publicado em inglês cujo o título é "What is Spark Job", especificamente [desta versão](https://sparkbyexamples.com/spark/what-is-spark-job/).
+
+
+# Referências
+1. Introdução ao Apache Spark. Fonte: [Site Sparkbyexamples](https://sparkbyexamples.com/)
