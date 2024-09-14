@@ -44,6 +44,7 @@ Abaixo alguns exemplos de ações que podem disparar a criação de um **_Spark 
 5. **foreach()**: Esta ação aplica uma função para cada elemento do RDD ou DataFrame, como escrever dados em um banco de dados ou enviar os dados para outro ponto da rede. Quando chamado, aciona a computação de todas as transformações até a operação **_foreach_** e cria um job para executar este processo.
 
 Em geral, qualquer ação que exija a transformação aplicada em um RDD ou Dataframe irá disparar a criação de um **_Spark Job_**
+
 # Notas
 * Este artigo foi inicialmente traduzido, total ou parcialmente, do artigo publicado em inglês cujo o título é "What is Spark Job", especificamente [desta versão](https://sparkbyexamples.com/spark/what-is-spark-job/).
 
