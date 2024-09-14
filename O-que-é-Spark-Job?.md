@@ -38,9 +38,9 @@ Portanto, um **_Spark Job_** é criado quando um ação é chamada em um RDD ou 
 Abaixo alguns exemplos de ações que podem disparar a criação de um **_Spark Job_**:
 
 1. **count()**: Esta ação retorna o número de elementos em um RDD ou Dataframe. Quando chamado, aciona a computação de todas as transformações que levam à contagem final e cria um job para executar o cálculo.
-2. **collect()**: Esta ação retorna todos os elementos de um RDD ou Dataframe como um _array_ para o **_Driver Program_**. Quando o **collect()** é executado, aciona a computação de todas as transformações que levam à coleção final dos dados e cria um job para executar o 
-3. **saveAsTextFile()**:
-4. **reduce()**:
+2. **collect()**: Esta ação retorna todos os elementos de um RDD ou Dataframe como um _array_ para o **_Driver Program_**. Quando o **collect()** é executado, aciona a computação de todas as transformações que levam à coleção final dos dados e cria um job para executar o todas as transformações.
+3. **saveAsTextFile()**: Esta ação salva o conteúdo do RDD como um arquivo texto em um local específico. Quando chamado, aciona a computação de todas as transformações que levam à geração do arquivo final e cria um job para executar este processo e salvar o arquivo no local especificado.
+4. **reduce()**: Esta ação aplica um operador binário aos elementos do RDD e retorna o resultado. Quando chamado, aciona a computação de todas as transformações que levam até a operação **_reduce_** e cria um job para execução deste processo.
 5. **foreach()**:
 
 Em geral, qualquer ação que exija a transformação aplicada em um RDD ou Dataframe irá disparar a criação de um **_Spark Job_**
