@@ -12,7 +12,14 @@ Quando um **_Spark Job_** é submetido, é então dividido em **_Spark Stages_**
 
 # 2 - Tipos de Spark Stage
 
+Existem dois tipos de **_Spark Stage_**:
 
+
+1. **_Narrow Stages_**: Narrow stages, ou estágios estreitos, são estágios onde o dado não precisa ser "embaralhado", "compartilhado" entre nós de um _cluster_. Em outras palavras, cada tarefa (**_Spark Task_**) em um estágio estreito opera em um subconjunto de partições de seu RDD pai. _Narrow stages_ são executados em paralelo e podem ser sequenciados sem interdependência de dados.
+
+2. **_Wide Stages_**: Wide stages, ou estágios amplos, são estágios onde o dado precisa ser "embaralhado", "compartilhado" entre nós de um _cluster_. Isso acontece porque cada tarefa (**_Spark Task_**) em um estágio amplo opera em todas as partições de seu RDD pai. Estágios amplos envolvem muito processamento para compartilhar dados e são mais custosos para serem processados do que um estágio estreito.
+
+A typical Spark job consists of multiple stages. Each stage is a sequence of transformations and actions on the input data. When a Spark job is submitted, Spark evaluates the execution plan and divides the job into multiple stages based on the dependencies between the transformations. Spark executes each stage in parallel, where each stage can have multiple tasks running on different nodes in the cluster.
 
 
 # Notas
