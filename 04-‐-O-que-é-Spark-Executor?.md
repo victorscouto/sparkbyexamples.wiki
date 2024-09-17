@@ -6,9 +6,9 @@ O **_Spark Executor_** é onde todo o trabalho bruto de processamento do dado ac
 
 Quando o programa **_Spark Driver_** submete uma tarefa para o _cluster_, essas pequenas unidades de trabalho chamado de "tarefa" é organizado, agendado, para processar no **_Spark Executor_** disponível no _cluster_. **_Spark Executor_** é responsável por executar estas tarefas em paralelo e retorna o resultado devolta para o programa **_Spark Driver_**.
 
-Each Executor is allocated a certain amount of memory and CPU resources when it is started, and it uses this memory to store data in memory for faster access during computations. Executors also manage the data stored in the cache and disk, and they handle shuffle operations (when data needs to be exchanged between nodes).
+Cada executor recebe uma certa quantidade de memória e recursos de CPU quando iniciado, que utiliza esta memória para armazenar o dado para um acesso rápido durante a execução dos processamentos. **_Apache Executors_** também gerenciam os dados armazenados em _cache_ e disco, e aplicam neles as operações que exigem dados compartilhados entre nós.
 
-By default, Spark creates one Executor per node in the cluster, but you can configure the number of Executors based on your application’s needs. The number of Executors can affect the performance of your Spark application, so it’s important to choose the right number based on the available resources and the nature of the data processing tasks.
+Por padrão, Spark cria um executor por nó em um _cluster_, mas pode ser configurado o número de executores baseado nas necessidades da sua aplicação. O número de executores pode afetar a performance da aplicação Spark, então é importante escolher o número correto baseado nos recursos disponíveis e na natureza das tarefas de processamento de dados.
 
 # 2 - Tipos de Spark Executor
 
