@@ -33,7 +33,7 @@ Cada tipo de executor tem suas vantagens e desvantagens, e a escolha do **_Spark
 
 
 # Notas
-* Este artigo foi inicialmente traduzido, total ou parcialmente, do artigo publicado em inglês cujo o título é "What is Spark Executor", especificamente [desta versão](hhttps://sparkbyexamples.com/spark/what-is-spark-executor/).
+* Este artigo foi inicialmente traduzido, total ou parcialmente, do artigo publicado em inglês cujo o título é "What is Spark Executor", especificamente [desta versão](https://sparkbyexamples.com/spark/what-is-spark-executor/).
 
 
 # Referências
