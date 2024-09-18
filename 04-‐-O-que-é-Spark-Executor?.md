@@ -10,20 +10,20 @@ Cada executor recebe uma certa quantidade de memória e recursos de CPU quando i
 
 Por padrão, Spark cria um executor por nó em um _cluster_, mas pode ser configurado o número de executores baseado nas necessidades da sua aplicação. O número de executores pode afetar a performance da aplicação Spark, então é importante escolher o número correto baseado nos recursos disponíveis e na natureza das tarefas de processamento de dados.
 
+
 # 2 - Tipos de Spark Executor
 
-In Apache Spark, there are different types of Executors that can be used based on the requirements of the application. These are:
+No Apache Spark, há diferentes tipos de **_Spark Executors_** que podem ser usados com base nas necessidades da aplicação Spark. São eles:
 
+1. **_Default Executor_**: Este é o tipo padrão de **_Spark Executor_** e é usado para uso geral de tarefas de processamento de dados. Cada nó em um _cluster_ executa um **_Default Executor_** por padrão.
 
-1. **_Default Executor_**: This is the default type of Executor in Spark, and it is used for general-purpose data processing tasks. Each node in the cluster runs one Default Executor by default.
+2. **_Coarse-Grained Executor_**: **_Coarse-Grained Executors_** são usados para tarefas que exigem muita memória, e eles podem ser configurados para ter muito mais memória comparado a um **_Default Executor_**. Eles são usados também quando uma aplicação Spark que necessitam processar arquivos muito grandes.
 
-2. **_Coarse-Grained Executor_**: Coarse-Grained Executors are used for tasks that require more memory, and they can be configured to have larger amounts of memory than the Default Executors. They are also used when the application has large datasets that need to be processed.
+3. **_Fine-Grained Executor_**: **_Fine-Grained Executors_** são usados para tarefas que requerem menos memória e são usados quando uma aplicação Spark tem muitas tarefas pequenas para serem processadas. Eles também são úteis em casos onde os dados não são distribuídos uniformemente entre os nós do cluster.
 
-3. **_Fine-Grained Executor_**: Fine-Grained Executors are used for tasks that require less memory and are used when the application has many small tasks to perform. They are also useful in cases where the data is not evenly distributed across the nodes in the cluster.
+4. **_External Executors_**: **_External Executors_** são usados quando a aplicação Spark precisa usar recursos externos para realizar o processamento. Por exemplo, se a aplicação precisa usar uma GPU para processar, um **_External Executor_** pode ser usado para descarregar o processamento para a GPU.
 
-4. **_External Executors_**: External Executors are used when the application needs to use external resources for processing. For example, if the application needs to use a GPU for processing, an External Executor can be used to offload the processing to the GPU.
-
-Each type of Executor has its own advantages and disadvantages, and the choice of Executor depends on the requirements of the application. For example, if the application has a large dataset to process, a Coarse-Grained Executor might be more suitable, while if the application has many small tasks, a Fine-Grained Executor might be more appropriate.
+Cada tipo de executor tem suas vantagens e desvantagens, e a escolha do **_Spark Executor_** ideal depende dos requisitos para sua aplicação Spark. Por exemplo, se a aplicação Spark tem grandes arquivos para processar, um **_Coarse-Grained Executor_** deve ser mais adequado, enquanto se a aplicação tem muitas tarefas pequenas para executar, um **_Fine-Grained Executor_** deve ser mais apropriado.
 
 # 3 - Configurações do Spark Executor
 
