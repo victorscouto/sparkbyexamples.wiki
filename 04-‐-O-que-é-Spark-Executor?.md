@@ -27,6 +27,23 @@ Cada tipo de executor tem suas vantagens e desvantagens, e a escolha do **_Spark
 
 # 3 - Configurações do Spark Executor
 
+O Apache Spark possui algumas opções de configuração para o **_Spark Executor_** que possibilitam aperfeiçoar seu processamento e o uso de recursos. Abaixo, alguns itens que podem ser configurados:
+
+
+1. **_Executor Memory_**: Este item especifica a quantidade de memória alocada para cada executor. Por padrão, este parâmetro é configurado com 1g (1 gigabyte), mas pode ser ajustado para maior ou menor uso de memória, baseado nas necessidades da aplicação Spark. Esta opção de configuração pode ser alterada usando o parâmetro **--executor-memory** quando a aplicação Spark é lançada.
+
+2. **_Executor Cores_**: This specifies the number of CPU cores that are allocated to each Executor. By default, this is set to 1 core, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --executor-cores flag when launching a Spark application.
+
+3. **_Number of Executors_**: This specifies the number of Executors that are launched on each node in the Spark cluster. By default, this is set to 2, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --num-executors flag when launching a Spark application.
+
+4. **_Executor Garbage Collection (GC)_**: Spark provides two different types of Garbage Collection algorithms for Executors: the default is Concurrent Mark and Sweep (CMS), but the alternative is the Garbage First (G1) collector. Depending on the workload and data size, different GC algorithms might perform better or worse, so it’s worth trying out different settings.
+
+5. **_Overhead Memory_**: This specifies the amount of memory reserved for system processes such as JVM overhead and off-heap buffers. By default, this is set to 10% of the Executor Memory, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --executor-memory-overhead flag when launching a Spark application.
+
+6. **_Shuffle Memory_**: This specifies the amount of memory allocated for Spark’s shuffle operations, which are used to exchange data between Executors. By default, this is set to 384 MB, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --spark.shuffle.memoryFraction flag when launching a Spark application.
+
+These are just some of the configuration options available for Spark Executors. Optimizing these settings can significantly improve the performance and resource utilization of Spark applications.
+
 # 4 - Performance do Spark Executor
 
 # 5 - Usos do Spark Executor
