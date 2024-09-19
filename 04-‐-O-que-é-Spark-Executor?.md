@@ -32,7 +32,7 @@ O Apache Spark possui algumas opções de configuração para o **_Spark Executo
 
 1. **_Executor Memory_**: Este item especifica a quantidade de memória alocada para cada executor. Por padrão, este parâmetro é configurado com 1g (1 gigabyte), mas pode ser ajustado para maior ou menor uso de memória, baseado nas necessidades da aplicação Spark. Esta opção de configuração pode ser alterada usando o parâmetro **--executor-memory** quando a aplicação Spark é lançada.
 
-2. **_Executor Cores_**: This specifies the number of CPU cores that are allocated to each Executor. By default, this is set to 1 core, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --executor-cores flag when launching a Spark application.
+2. **_Executor Cores_**: Este item especifica a quantidade de CPUs que são alocados para cada executor. Por padrão, este parâmetro é configurado com 1 _core_, mas pode ser ajustado para maior ou menor quantidade de _cores_ baseado nas necessidades da aplicação Spark. Esta opção de configuração pode ser alterada usando o parâmetro **--executor-cores** quando a aplicação Spark é lançada.
 
 3. **_Number of Executors_**: This specifies the number of Executors that are launched on each node in the Spark cluster. By default, this is set to 2, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --num-executors flag when launching a Spark application.
 
