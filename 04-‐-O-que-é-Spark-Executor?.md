@@ -41,9 +41,9 @@ O Apache Spark possui algumas opções de configuração para o **_Spark Executo
 5. **_Overhead Memory_**: Este item especifica a quantidade de memória reservada para os processos de sistema como **_JVM overhead_** e **_off-heap buffers_**. Por padrão, este parâmetro é configurado para usar 10% da memória 
 do executor, mas este parâmetro pode ser ajustado para utilizar mais ou menos memória configurando **--executor-memory-overhead**, baseado nas necessidades da aplicação Spark.
 
-6. **_Shuffle Memory_**: This specifies the amount of memory allocated for Spark’s shuffle operations, which are used to exchange data between Executors. By default, this is set to 384 MB, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --spark.shuffle.memoryFraction flag when launching a Spark application.
+6. **_Shuffle Memory_**: Este item espcifica a quantidade de memoria alocada para o Spark realizar as operações de **_shuffle_**, que são usados para compartilhar dados entre executores. Por padrão, este item vem configurado com 384MB, mas pode ser ajustado para maior ou menor valor baseado nas becessidades de sua aplicação Spark. Esta configuração pode ser ajustada com o parâmetro **--spark.shuffle.memoryFraction** quando a aplicação Spark é lançada.
 
-These are just some of the configuration options available for Spark Executors. Optimizing these settings can significantly improve the performance and resource utilization of Spark applications.
+Estas são algumas das opções possíveis de se configurar em um **_Spark Executor_**. O ajuste destes parâmetros de acordo com as necessidades da sua aplicação Spark pode melhorar a performance e o uso dos recursos pela aplicação Spark.
 
 # 4 - Performance do Spark Executor
 
