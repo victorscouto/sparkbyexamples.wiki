@@ -38,7 +38,8 @@ O Apache Spark possui algumas opções de configuração para o **_Spark Executo
 
 4. **_Executor Garbage Collection (GC)_**: Spark disponibiliza dois tipos de algoritmos para _garbage collection_ para **_Spark Executor_**: o padrão é o _Concurrent Mark and Sweep (CMS)_, mas há a alternativa _Garbage First (G1) collector_. Dependendo do tamanho da carga de trabalho e dos dados em processamento, diferentes algoritmos de _garbage collector_ pode mostrar performance melhor ou pior, portanto, é interessante experimentar configurações diferentes.
 
-5. **_Overhead Memory_**: This specifies the amount of memory reserved for system processes such as JVM overhead and off-heap buffers. By default, this is set to 10% of the Executor Memory, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --executor-memory-overhead flag when launching a Spark application.
+5. **_Overhead Memory_**: Este item especifica a quantidade de memória reservada para os processos de sistema como **_JVM overhead_** e **_off-heap buffers_**. Por padrão, este parâmetro é configurado para usar 10% da memória 
+do executor, mas este parâmetro pode ser ajustado para utilizar mais ou menos memória configurando **--executor-memory-overhead**, baseado nas necessidades da aplicação Spark.
 
 6. **_Shuffle Memory_**: This specifies the amount of memory allocated for Spark’s shuffle operations, which are used to exchange data between Executors. By default, this is set to 384 MB, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --spark.shuffle.memoryFraction flag when launching a Spark application.
 
