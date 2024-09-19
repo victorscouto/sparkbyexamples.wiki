@@ -34,7 +34,8 @@ O Apache Spark possui algumas opções de configuração para o **_Spark Executo
 
 2. **_Executor Cores_**: Este item especifica a quantidade de CPUs que são alocados para cada executor. Por padrão, este parâmetro é configurado com 1 _core_, mas pode ser ajustado para maior ou menor quantidade de _cores_ baseado nas necessidades da aplicação Spark. Esta opção de configuração pode ser alterada usando o parâmetro **--executor-cores** quando a aplicação Spark é lançada.
 
-3. **_Number of Executors_**: This specifies the number of Executors that are launched on each node in the Spark cluster. By default, this is set to 2, but it can be increased or decreased based on the requirements of the application. This configuration option can be set using the --num-executors flag when launching a Spark application.
+3. **_Number of Executors_**: Este item especifica o número de executores que serão lançados em cada nó **_Spark cluster_**. Por padrão, este parâmetro é configurado com 2 executores, mas pode ser ajustado para maior ou menor quantidade de executores de acordo com as necessidades da aplicação Spark. Esta configuração pode ser ajustada pelo parâmetro **--num-executors** quando a aplicação Spark é lançada.
+This specifies the number of Executors that are launched on each node in the Spark cluster.
 
 4. **_Executor Garbage Collection (GC)_**: Spark provides two different types of Garbage Collection algorithms for Executors: the default is Concurrent Mark and Sweep (CMS), but the alternative is the Garbage First (G1) collector. Depending on the workload and data size, different GC algorithms might perform better or worse, so it’s worth trying out different settings.
 
