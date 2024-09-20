@@ -49,7 +49,7 @@ Estas são algumas das opções possíveis de se configurar em um **_Spark Execu
 
 A performance do **_Spark Executors_** pode gerar impacto significante na performance geral de uma aplicação Spark. Aqui estão alguns fatores que podem influenciar na performance do **_Spark Executors_**:
 
-1. **Memory**: Each Executor is allocated a certain amount of memory, and the amount of memory allocated can affect the performance of the Executor. If an Executor runs out of memory, it may need to spill data to disk, which can slow down processing.
+1. **Memory**: Cada executor recebe uma quantidade de memória e esta quantidade pode afetar a performance do executor. Se um executor atinge seu limite de memória, é necessário que o executor use o disco, o que torna o acesso ao dado mais demorado.
 
 2. **CPU**: Executors rely on CPU resources to perform computations, and the number of CPU cores allocated to an Executor can affect its performance. If an Executor is allocated fewer CPU cores than it needs, it may become a bottleneck and slow down processing.
 
