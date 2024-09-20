@@ -53,9 +53,9 @@ A performance do **_Spark Executors_** pode gerar impacto significante na perfor
 
 2. **CPU**: Executores usam CPU para processar as transformações de dados e o numero se CPU _core_ alocado para o executor pode afetar a performance de processamento. Se um executor estiver com menos CPU _core_ disponívelem comparação com o que é necessário, isso irase tor ar um gargalo e deixar o processamento mais lento.
 
-3. **Network**: Executors need to communicate with each other to exchange data, and the network bandwidth available to the Executors can affect the performance of the application. Slow network connections can cause delays in data transfer, which can slow down processing.
+3. **Network**: Executores pre isam se comunicar com demais executores para compartilhar dados entre si, e a banda-larga disponível para os executores pode afetar a performance dessa comunicação. Conexões de rede lentas podem causar atrasos em transferência de dados, que pode tornar o processamento da aplicação mais lento.
 
-4. **Data Distribution**: The way data is distributed across the cluster can affect the performance of the Executors. If data is skewed, meaning that some nodes have more data to process than others, it can cause some Executors to become bottlenecks and slow down processing.
+4. **Data Distribution**: A forma como os dados estão distribuídos no _cluster_ pode afetar a performance do executor. Se os dados estiverem desbalanceados, significa que alguns nós estão com mais dados para processar que outros, o que pode causar gargalos de processamento e tornar o o processamento da aplicação no geral mais lenta.
 
 5. **Task Granularity**: The granularity of the tasks assigned to Executors can affect their performance. If tasks are too small, there may be too much overhead associated with task scheduling and data transfer, which can slow down processing. Conversely, if tasks are too large, they may take longer to complete, which can also slow down processing.
 
