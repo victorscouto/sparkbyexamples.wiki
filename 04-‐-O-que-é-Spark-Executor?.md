@@ -47,6 +47,21 @@ Estas são algumas das opções possíveis de se configurar em um **_Spark Execu
 
 # 4 - Performance do Spark Executor
 
+A performance do **_Spark Executors_** pode gerar impacto significante na performance geral de uma aplicação Spark. Aqui estão alguns fatores que podem influenciar na performance do **_Spark Executors_**:
+
+1. **Memory**: Each Executor is allocated a certain amount of memory, and the amount of memory allocated can affect the performance of the Executor. If an Executor runs out of memory, it may need to spill data to disk, which can slow down processing.
+
+2. **CPU**: Executors rely on CPU resources to perform computations, and the number of CPU cores allocated to an Executor can affect its performance. If an Executor is allocated fewer CPU cores than it needs, it may become a bottleneck and slow down processing.
+
+3. **Network**: Executors need to communicate with each other to exchange data, and the network bandwidth available to the Executors can affect the performance of the application. Slow network connections can cause delays in data transfer, which can slow down processing.
+
+4. **Data Distribution**: The way data is distributed across the cluster can affect the performance of the Executors. If data is skewed, meaning that some nodes have more data to process than others, it can cause some Executors to become bottlenecks and slow down processing.
+
+5. **Task Granularity**: The granularity of the tasks assigned to Executors can affect their performance. If tasks are too small, there may be too much overhead associated with task scheduling and data transfer, which can slow down processing. Conversely, if tasks are too large, they may take longer to complete, which can also slow down processing.
+
+In order to optimize the performance of Spark Executors, it’s important to balance the resources allocated to each Executor, tune the application to minimize data skew and optimize the task granularity, and choose the appropriate type of Executor based on the specific requirements of the application.
+
+
 # 5 - Usos do Spark Executor
 
 
