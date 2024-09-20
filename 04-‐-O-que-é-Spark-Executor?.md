@@ -51,7 +51,7 @@ A performance do **_Spark Executors_** pode gerar impacto significante na perfor
 
 1. **Memory**: Cada executor recebe uma quantidade de memória e esta quantidade pode afetar a performance do executor. Se um executor atinge seu limite de memória, é necessário que o executor use o disco, o que torna o acesso ao dado mais demorado.
 
-2. **CPU**: Executors rely on CPU resources to perform computations, and the number of CPU cores allocated to an Executor can affect its performance. If an Executor is allocated fewer CPU cores than it needs, it may become a bottleneck and slow down processing.
+2. **CPU**: Executores usam CPU para processar as transformações de dados e o numero se CPU _core_ alocado para o executor pode afetar a performance de processamento. Se um executor estiver com menos CPU _core_ disponívelem comparação com o que é necessário, isso irase tor ar um gargalo e deixar o processamento mais lento.
 
 3. **Network**: Executors need to communicate with each other to exchange data, and the network bandwidth available to the Executors can affect the performance of the application. Slow network connections can cause delays in data transfer, which can slow down processing.
 
@@ -64,6 +64,21 @@ In order to optimize the performance of Spark Executors, it’s important to bal
 
 # 5 - Usos do Spark Executor
 
+Spark Executors are the building blocks of Apache Spark, and they play a critical role in processing data in a distributed manner. Here are some common use cases where Spark Executors are used:
+
+1. **Data Processing**: Executors are responsible for processing data in parallel on a Spark cluster. They perform tasks such as filtering, aggregating, joining, and transforming data.
+
+2. **Machine Learning**: Spark’s Machine Learning library, MLlib, uses Executors to perform machine learning tasks such as training models, making predictions, and evaluating models.
+
+3. **Streaming Data**: Spark Streaming uses Executors to process streaming data in real-time. Executors are responsible for processing data in batches and updating the state of the streaming job.
+
+4. **Graph Processing**: Spark’s GraphX library uses Executors to perform graph processing tasks such as graph traversal, vertex and edge mapping, and graph algorithms.
+
+5. **Interactive Analytics**: Spark SQL, which provides a high-level API for querying structured and semi-structured data, uses Executors to execute SQL queries on large datasets.
+
+6. **Batch Processing**: Spark can be used for batch processing tasks such as ETL (Extract, Transform, Load), data warehousing, and report generation. Executors are responsible for processing these tasks in parallel on a Spark cluster.
+
+Overall, Spark Executors are a fundamental component of Apache Spark, and they are used in a wide range of data processing and analysis tasks, from simple data transformations to complex machine learning and graph processing tasks.
 
 # Notas
 * Este artigo foi inicialmente traduzido, total ou parcialmente, do artigo publicado em inglês cujo o título é "What is Spark Executor", especificamente [desta versão](https://sparkbyexamples.com/spark/what-is-spark-executor/).
